@@ -81,6 +81,18 @@
      "rakuten",
      "yahoo_shopping"
     ]
+   },
+   {
+    "checkedAt": "2026-12-01T21:02:48+09:00",
+    "lowestUnitPrice": 6250,
+    "top3AvgUnitPrice": 6647,
+    "medianUnitPrice": 7150,
+    "offerCount": 9,
+    "status": "ok",
+    "degraded": [
+     "rakuten",
+     "yahoo_shopping"
+    ]
    }
   ],
   "summer": [
@@ -164,6 +176,18 @@
      "rakuten",
      "yahoo_shopping"
     ]
+   },
+   {
+    "checkedAt": "2026-12-01T21:02:48+09:00",
+    "lowestUnitPrice": 3380,
+    "top3AvgUnitPrice": 3380,
+    "medianUnitPrice": 3925,
+    "offerCount": 12,
+    "status": "ok",
+    "degraded": [
+     "rakuten",
+     "yahoo_shopping"
+    ]
    }
   ],
   "wz1": [
@@ -242,6 +266,18 @@
     "top3AvgUnitPrice": 8809,
     "medianUnitPrice": 11000,
     "offerCount": 21,
+    "status": "ok",
+    "degraded": [
+     "rakuten",
+     "yahoo_shopping"
+    ]
+   },
+   {
+    "checkedAt": "2026-12-01T21:02:48+09:00",
+    "lowestUnitPrice": 8000,
+    "top3AvgUnitPrice": 8809,
+    "medianUnitPrice": 12700,
+    "offerCount": 23,
     "status": "ok",
     "degraded": [
      "rakuten",
