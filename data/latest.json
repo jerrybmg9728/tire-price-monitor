@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-03T03:25:55+09:00",
+ "checkedAt": "2026-12-04T07:15:45+09:00",
  "size": "155/65R14",
  "targets": [
   {
@@ -64,20 +64,20 @@
  ],
  "snapshots": {
   "vrx3": {
-   "checkedAt": "2026-12-03T03:25:55+09:00",
+   "checkedAt": "2026-12-04T07:15:45+09:00",
    "status": "ok",
    "lowestUnitPrice": 7125,
    "lowestSetPrice": 28500,
    "lowestStore": "個人出品",
    "lowestMarket": "yahoo_auction",
    "lowestUrl": "https://auctions.yahoo.co.jp/jp/auction/r1254409051",
-   "medianUnitPrice": 7150,
-   "top3AvgUnitPrice": 7125,
-   "offerCount": 10,
+   "medianUnitPrice": 7200,
+   "top3AvgUnitPrice": 7175,
+   "offerCount": 4,
    "perMarket": {
     "rakuten": 0,
     "yahoo_shopping": 0,
-    "yahoo_auction": 10,
+    "yahoo_auction": 4,
     "amazon": 0
    },
    "marketStatus": {
@@ -86,13 +86,14 @@
     "yahoo_auction": "ok"
    },
    "excluded": {
-    "入札あり": 11,
+    "入札あり": 13,
     "タイトルに別の価格の記載あり": 13,
-    "本数の記載なし": 8,
+    "除外語「中古」": 5,
+    "本数の記載なし": 5,
+    "即決なし": 3,
+    "除外語「ホイールセット」": 3,
     "新品以外": 3,
-    "単価が範囲外": 1,
-    "除外語「ホイールセット」": 2,
-    "即決なし": 2
+    "単価が範囲外": 1
    },
    "offers": [
     {
@@ -103,28 +104,6 @@
      "quantity": 4,
      "unit_price": 7125,
      "url": "https://auctions.yahoo.co.jp/jp/auction/r1254409051",
-     "shipping": 0,
-     "inferred": false
-    },
-    {
-     "market": "yahoo_auction",
-     "store": "個人出品",
-     "title": "当日〜2日後出荷4本送料込★2026年★ブリヂストン☆ブリザック☆155/65R14★VRX3★スタッドレスタイヤ☆冬タイヤ、軽自動車サイズ6",
-     "price": 28500,
-     "quantity": 4,
-     "unit_price": 7125,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/c1253714530",
-     "shipping": 0,
-     "inferred": false
-    },
-    {
-     "market": "yahoo_auction",
-     "store": "個人出品",
-     "title": "当日〜2日後出荷4本送料込★2026年★ブリヂストン☆ブリザック☆155/65R14★VRX3★スタッドレスタイヤ☆冬タイヤ、軽自動車サイズ3",
-     "price": 28500,
-     "quantity": 4,
-     "unit_price": 7125,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/e1253737564",
      "shipping": 0,
      "inferred": false
     },
@@ -142,39 +121,6 @@
     {
      "market": "yahoo_auction",
      "store": "個人出品",
-     "title": "送料無料 2026年製 新品未使用品 スタッドレス 155/65R14 ブリヂストン VRX3 4本セット 軽自動車 セール 在庫あり",
-     "price": 28600,
-     "quantity": 4,
-     "unit_price": 7150,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/s1253349352",
-     "shipping": 0,
-     "inferred": false
-    },
-    {
-     "market": "yahoo_auction",
-     "store": "個人出品",
-     "title": "送料無料 新品 スタッドレス 155/65R14 BS VRX3 2026年製 4本セット 在庫あり",
-     "price": 28600,
-     "quantity": 4,
-     "unit_price": 7150,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/1252393832",
-     "shipping": 0,
-     "inferred": false
-    },
-    {
-     "market": "yahoo_auction",
-     "store": "個人出品",
-     "title": "2026年製 全国送料込 ブリヂストンVRX3 155/65R14 4本セット",
-     "price": 28800,
-     "quantity": 4,
-     "unit_price": 7200,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/1254621469",
-     "shipping": 0,
-     "inferred": false
-    },
-    {
-     "market": "yahoo_auction",
-     "store": "個人出品",
      "title": "【送料無料 2026年製 4本セット】日本製 VRX3 155/65R14 75Q 4本送料込み 29000円 BS スタッドレス ブリヂストン 155/65/14 個人宅宛てOK!",
      "price": 29000,
      "quantity": 4,
@@ -185,42 +131,31 @@
     },
     {
      "market": "yahoo_auction",
-     "store": "個人出品",
-     "title": "【全国送料無料】ブリヂストン BLIZZAK VRX3 155/65R14 26年製 冬 スタッドレス 4本セット! ☆在庫あり!数量限定!【※個人宅配送不可】",
-     "price": 29800,
-     "quantity": 4,
-     "unit_price": 7450,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/u1254198348",
-     "shipping": 0,
-     "inferred": false
-    },
-    {
-     "market": "yahoo_auction",
      "store": "ストア出品",
-     "title": "【新品】2026年製 BRIDGESTONE BLIZZAK VRX3 155/65R14 75Q スタッドレスタイヤ 4本セット ブリヂストン ブリザック",
-     "price": 30800,
+     "title": "2026年製 ブリヂストン ブリザック VRX3 155/65R14 75Q スタッドレスタイヤ4本セット",
+     "price": 35800,
      "quantity": 4,
-     "unit_price": 7700,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/g1254229115",
+     "unit_price": 8950,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/n1254770750",
      "shipping": 0,
      "inferred": false
     }
    ],
-   "previousLowestUnitPrice": 6250,
+   "previousLowestUnitPrice": 7125,
    "degraded": [
     "rakuten",
     "yahoo_shopping"
    ]
   },
   "summer": {
-   "checkedAt": "2026-12-03T03:25:55+09:00",
+   "checkedAt": "2026-12-04T07:15:45+09:00",
    "status": "ok",
    "lowestUnitPrice": 3380,
    "lowestSetPrice": 13520,
    "lowestStore": "ストア出品",
    "lowestMarket": "yahoo_auction",
-   "lowestUrl": "https://auctions.yahoo.co.jp/jp/auction/c1254546963",
-   "medianUnitPrice": 3950,
+   "lowestUrl": "https://auctions.yahoo.co.jp/jp/auction/f1254707938",
+   "medianUnitPrice": 3550,
    "top3AvgUnitPrice": 3380,
    "offerCount": 13,
    "perMarket": {
@@ -236,10 +171,8 @@
    },
    "excluded": {
     "新品以外": 21,
-    "本数の記載なし": 2,
-    "除外語「中古」": 12,
-    "入札あり": 1,
-    "即決なし": 1
+    "除外語「中古」": 15,
+    "本数の記載なし": 1
    },
    "offers": [
     {
@@ -249,18 +182,7 @@
      "price": 13520,
      "quantity": 4,
      "unit_price": 3380,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/c1254546963",
-     "shipping": 0,
-     "inferred": false
-    },
-    {
-     "market": "yahoo_auction",
-     "store": "ストア出品",
-     "title": "155/65R14 75T 4本セット 2026年製造 新品サマータイヤ APTANY RP203A 送料無料 155/65/14",
-     "price": 13520,
-     "quantity": 4,
-     "unit_price": 3380,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/j1253942919",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/f1254707938",
      "shipping": 0,
      "inferred": false
     },
@@ -278,11 +200,22 @@
     {
      "market": "yahoo_auction",
      "store": "ストア出品",
-     "title": "155/65R14 75T 4本セット 2026年製造 新品サマータイヤ GRENLANDER COLO H02 送料無料 155/65/14",
-     "price": 13920,
+     "title": "155/65R14 75T 4本セット 2026年製造 新品サマータイヤ APTANY RP203A 送料無料 155/65/14",
+     "price": 13520,
      "quantity": 4,
+     "unit_price": 3380,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/t1254672810",
+     "shipping": 0,
+     "inferred": false
+    },
+    {
+     "market": "yahoo_auction",
+     "store": "ストア出品",
+     "title": "155/65R14 75T 2本セット 2026年製造 新品サマータイヤ GRENLANDER COLO H02 送料無料 155/65/14",
+     "price": 6960,
+     "quantity": 2,
      "unit_price": 3480,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/r1254373118",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/l1254459207",
      "shipping": 0,
      "inferred": false
     },
@@ -293,7 +226,18 @@
      "price": 13920,
      "quantity": 4,
      "unit_price": 3480,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/n1254343557",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/j1254671644",
+     "shipping": 0,
+     "inferred": false
+    },
+    {
+     "market": "yahoo_auction",
+     "store": "ストア出品",
+     "title": "155/65R14 75T 4本セット 2026年製造 新品サマータイヤ GRENLANDER COLO H02 送料無料 155/65/14",
+     "price": 13920,
+     "quantity": 4,
+     "unit_price": 3480,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/c1254767604",
      "shipping": 0,
      "inferred": false
     },
@@ -321,6 +265,17 @@
     },
     {
      "market": "yahoo_auction",
+     "store": "個人出品",
+     "title": "2026年製 ミシュラン エナジー セイバー4 155/65R14 ( 4本セット) サマータイヤ 夏タイヤ 正規輸入品!",
+     "price": 17200,
+     "quantity": 4,
+     "unit_price": 4300,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/c1244683786",
+     "shipping": null,
+     "inferred": false
+    },
+    {
+     "market": "yahoo_auction",
      "store": "ストア出品",
      "title": "新品未使用 155/65R14 2026年 低燃費 夏タイヤ ベトナム製 BRIDGESTONE NEWNO 4本 N-BOX N-WGN ワゴンR スペーシア タント 新潟",
      "price": 17820,
@@ -328,28 +283,6 @@
      "unit_price": 4455,
      "url": "https://auctions.yahoo.co.jp/jp/auction/k1254480577",
      "shipping": null,
-     "inferred": false
-    },
-    {
-     "market": "yahoo_auction",
-     "store": "個人出品",
-     "title": "2026年製 ミシュラン エナジー セイバー4 155/65R14 ( 4本セット) サマータイヤ 夏タイヤ 正規輸入品!",
-     "price": 21750,
-     "quantity": 4,
-     "unit_price": 5438,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/q1254216902",
-     "shipping": 0,
-     "inferred": false
-    },
-    {
-     "market": "yahoo_auction",
-     "store": "個人出品",
-     "title": "【送料無料】夏タイヤ 2026年製 BRIDGESTONE NEWNO 155/65R14 4本セット税込¥22,000円-",
-     "price": 22000,
-     "quantity": 4,
-     "unit_price": 5500,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/b1254253454",
-     "shipping": 0,
      "inferred": false
     }
    ],
@@ -360,20 +293,20 @@
    ]
   },
   "wz1": {
-   "checkedAt": "2026-12-03T03:25:55+09:00",
+   "checkedAt": "2026-12-04T07:15:45+09:00",
    "status": "ok",
    "lowestUnitPrice": 8000,
    "lowestSetPrice": 32000,
    "lowestStore": "個人出品",
    "lowestMarket": "yahoo_auction",
    "lowestUrl": "https://auctions.yahoo.co.jp/jp/auction/d1254121118",
-   "medianUnitPrice": 12100,
+   "medianUnitPrice": 12700,
    "top3AvgUnitPrice": 8809,
-   "offerCount": 24,
+   "offerCount": 25,
    "perMarket": {
     "rakuten": 0,
     "yahoo_shopping": 0,
-    "yahoo_auction": 24,
+    "yahoo_auction": 25,
     "amazon": 0
    },
    "marketStatus": {
@@ -383,12 +316,13 @@
    },
    "excluded": {
     "入札あり": 1,
-    "本数の記載なし": 5,
-    "即決なし": 9,
-    "新品以外": 5,
+    "本数の記載なし": 4,
+    "即決なし": 7,
+    "新品以外": 4,
+    "単価が範囲外": 2,
     "除外語「ホイールセット」": 4,
-    "除外語「中古」": 1,
-    "単価が範囲外": 1
+    "タイトルに別の価格の記載あり": 1,
+    "除外語「中古」": 2
    },
    "offers": [
     {
@@ -422,6 +356,17 @@
      "unit_price": 10428,
      "url": "https://auctions.yahoo.co.jp/jp/auction/n1252833356",
      "shipping": null,
+     "inferred": false
+    },
+    {
+     "market": "yahoo_auction",
+     "store": "個人出品",
+     "title": "在庫限り 新品2025年冬 155/65R14 75Q 4本セット スタッドレス ブリザック WZ-1 WZ1 タイヤ N-BOX サクラ デイズ スペーシア",
+     "price": 42000,
+     "quantity": 4,
+     "unit_price": 10500,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/p1254666457",
+     "shipping": 0,
      "inferred": false
     },
     {
@@ -471,17 +416,6 @@
     {
      "market": "yahoo_auction",
      "store": "個人出品",
-     "title": "新品 ブリヂストン 155/65R14 WZ-1 スタッドレス 4本 ダイハツ タント カスタム ムーヴ キャンバス コンテ ウェイク ミラ 純正サイズ",
-     "price": 43000,
-     "quantity": 4,
-     "unit_price": 10750,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/e1253015864",
-     "shipping": 0,
-     "inferred": false
-    },
-    {
-     "market": "yahoo_auction",
-     "store": "個人出品",
      "title": "新品 ブリヂストン155/65R14 WZ-1 スタッドレス 4本 ホンダ N-BOX カスタム N-BOX+ スラッシュ N-ONE e: N-WGN Nボックス 純正サイズ",
      "price": 43000,
      "quantity": 4,
@@ -493,11 +427,11 @@
     {
      "market": "yahoo_auction",
      "store": "個人出品",
-     "title": "新品 ブリヂストン 155/65R14 WZ-1 スタッドレス 4本 スズキ アルト ラパン MR ワゴンR スティングレー スペーシア カスタム ギア 純正size",
+     "title": "新品 ブリヂストン 155/65R14 WZ-1 スタッドレス 4本 ダイハツ タント カスタム ムーヴ キャンバス コンテ ウェイク ミラ 純正サイズ",
      "price": 43000,
      "quantity": 4,
      "unit_price": 10750,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/u1253317071",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/e1253015864",
      "shipping": 0,
      "inferred": false
     }
