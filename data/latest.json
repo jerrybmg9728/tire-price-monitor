@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-12T11:45:38+09:00",
+ "checkedAt": "2026-12-13T10:26:42+09:00",
  "size": "155/65R14",
  "targets": [
   {
@@ -64,20 +64,20 @@
  ],
  "snapshots": {
   "vrx3": {
-   "checkedAt": "2026-12-12T11:45:38+09:00",
+   "checkedAt": "2026-12-13T10:26:42+09:00",
    "status": "ok",
-   "lowestUnitPrice": 6550,
-   "lowestSetPrice": 26198,
+   "lowestUnitPrice": 4725,
+   "lowestSetPrice": 18900,
    "lowestStore": "個人出品",
    "lowestMarket": "yahoo_auction",
-   "lowestUrl": "https://auctions.yahoo.co.jp/jp/auction/s1255304728",
-   "medianUnitPrice": 6700,
-   "top3AvgUnitPrice": 6800,
-   "offerCount": 3,
+   "lowestUrl": "https://auctions.yahoo.co.jp/jp/auction/n1255303101",
+   "medianUnitPrice": 5500,
+   "top3AvgUnitPrice": 5242,
+   "offerCount": 5,
    "perMarket": {
     "rakuten": 0,
     "yahoo_shopping": 0,
-    "yahoo_auction": 3,
+    "yahoo_auction": 5,
     "amazon": 0
    },
    "marketStatus": {
@@ -86,45 +86,67 @@
     "yahoo_auction": "ok"
    },
    "excluded": {
-    "即決なし": 11,
-    "タイトルに別の価格の記載あり": 13,
-    "入札あり": 13,
-    "除外語「ホイールセット」": 2,
-    "新品以外": 4,
-    "本数の記載なし": 1,
-    "除外語「中古」": 3
+    "入札あり": 12,
+    "新品以外": 5,
+    "タイトルに別の価格の記載あり": 10,
+    "即決なし": 6,
+    "本数の記載なし": 5,
+    "除外語「中古」": 3,
+    "除外語「ホイールセット」": 4
    },
    "offers": [
     {
      "market": "yahoo_auction",
      "store": "個人出品",
-     "title": "法人宛配送限定【4本】2026年製 VRXIII 155/65R14 BS BRIDGESTONE BLIZZAK ブリヂストン ブリザック VRX3 沖縄/離島以外16",
-     "price": 26198,
+     "title": "4本28,900~ 155/65R14 75Q 新品2026年スタッドレス 冬 ブリザック VRX3 ブリヂストン(WBS007)155/65/14 冬 タイヤ",
+     "price": 18900,
      "quantity": 4,
-     "unit_price": 6550,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/s1255304728",
-     "shipping": 0,
-     "inferred": false
-    },
-    {
-     "market": "yahoo_auction",
-     "store": "ストア出品",
-     "title": "期間限定 法人様限定(個人様宛て不可) 2026年製造 ブリヂストン BLIZZAK VRX3 155/65R14 4本セット 冬タイヤ",
-     "price": 26800,
-     "quantity": 4,
-     "unit_price": 6700,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/s1255711440",
+     "unit_price": 4725,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/n1255303101",
      "shipping": null,
      "inferred": false
     },
     {
      "market": "yahoo_auction",
      "store": "個人出品",
-     "title": "送料無料 在庫新品 スタッドレス 2026年製 155/65R14 BS VRX3 4本セット 在庫あり",
-     "price": 28600,
+     "title": "★BRIDGESTONE BLIZZAK VRX3 155/65R14 75Q 【2025年10月製造 】ブリヂストン ブリザック 正規品 2本 VRX2後継 送料無料(1/2)",
+     "price": 11000,
+     "quantity": 2,
+     "unit_price": 5500,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/d1255971204",
+     "shipping": 0,
+     "inferred": false
+    },
+    {
+     "market": "yahoo_auction",
+     "store": "個人出品",
+     "title": "★BRIDGESTONE BLIZZAK VRX3 155/65R14 75Q 【2025年10月製造 】ブリヂストン ブリザック 正規品 2本 VRX2後継 送料無料 (2/2)",
+     "price": 11000,
+     "quantity": 2,
+     "unit_price": 5500,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/d1255965490",
+     "shipping": 0,
+     "inferred": false
+    },
+    {
+     "market": "yahoo_auction",
+     "store": "個人出品",
+     "title": "法人宛配送限定【4本】2026年製 VRXIII 155/65R14 BS BRIDGESTONE BLIZZAK ブリヂストン ブリザック VRX3 沖縄/離島以外16",
+     "price": 24919,
      "quantity": 4,
-     "unit_price": 7150,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/s1254306641",
+     "unit_price": 6230,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/s1255304728",
+     "shipping": 0,
+     "inferred": false
+    },
+    {
+     "market": "yahoo_auction",
+     "store": "個人出品",
+     "title": "個人宅配送OK【4本】2026年製 VRXIII 155/65R14 BRIDGESTONE BLIZZAK ブリヂストン ブリザック BS VRX3 沖縄/離島以外12",
+     "price": 27000,
+     "quantity": 4,
+     "unit_price": 6750,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/d1255859015",
      "shipping": 0,
      "inferred": false
     }
@@ -136,20 +158,20 @@
    ]
   },
   "summer": {
-   "checkedAt": "2026-12-12T11:45:38+09:00",
+   "checkedAt": "2026-12-13T10:26:42+09:00",
    "status": "ok",
-   "lowestUnitPrice": 3380,
-   "lowestSetPrice": 13520,
-   "lowestStore": "ストア出品",
+   "lowestUnitPrice": 2725,
+   "lowestSetPrice": 10900,
+   "lowestStore": "個人出品",
    "lowestMarket": "yahoo_auction",
-   "lowestUrl": "https://auctions.yahoo.co.jp/jp/auction/l1255843088",
-   "medianUnitPrice": 3956,
-   "top3AvgUnitPrice": 3380,
-   "offerCount": 16,
+   "lowestUrl": "https://auctions.yahoo.co.jp/jp/auction/h1255945721",
+   "medianUnitPrice": 3550,
+   "top3AvgUnitPrice": 2943,
+   "offerCount": 15,
    "perMarket": {
     "rakuten": 0,
     "yahoo_shopping": 0,
-    "yahoo_auction": 16,
+    "yahoo_auction": 15,
     "amazon": 0
    },
    "marketStatus": {
@@ -158,15 +180,38 @@
     "yahoo_auction": "ok"
    },
    "excluded": {
-    "新品以外": 17,
-    "除外語「中古」": 10,
-    "除外語「ホイールセット」": 1,
+    "新品以外": 19,
+    "除外語「中古」": 6,
     "入札あり": 1,
     "即決なし": 3,
+    "除外語「ホイールセット」": 2,
+    "除外語「ホイール付」": 1,
     "本数の記載なし": 1,
-    "サイズ違い": 1
+    "サイズ違い": 2
    },
    "offers": [
+    {
+     "market": "yahoo_auction",
+     "store": "個人出品",
+     "title": "送料別 新品 軽自動車 155/65R14 75H BRIDGESTONE ニューノ 2026年 国内正規品 サマー タイヤ 4本 N-BOX スペーシア タント (newno.16)",
+     "price": 10900,
+     "quantity": 4,
+     "unit_price": 2725,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/h1255945721",
+     "shipping": null,
+     "inferred": false
+    },
+    {
+     "market": "yahoo_auction",
+     "store": "個人出品",
+     "title": "送料別 2026年 国内正規品 軽自動車 155/65R14 75H ブリヂストン NEWNO 新品 夏 タイヤ 4本 ワゴンR ムーヴ デイズ ルークス (newno.21)",
+     "price": 10900,
+     "quantity": 4,
+     "unit_price": 2725,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/w1255950178",
+     "shipping": null,
+     "inferred": false
+    },
     {
      "market": "yahoo_auction",
      "store": "ストア出品",
@@ -174,7 +219,7 @@
      "price": 13520,
      "quantity": 4,
      "unit_price": 3380,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/l1255843088",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/h1255957281",
      "shipping": 0,
      "inferred": false
     },
@@ -196,7 +241,7 @@
      "price": 6760,
      "quantity": 2,
      "unit_price": 3380,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/w1255782985",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/j1256033541",
      "shipping": 0,
      "inferred": false
     },
@@ -254,28 +299,6 @@
      "url": "https://auctions.yahoo.co.jp/jp/auction/c1255581654",
      "shipping": 0,
      "inferred": false
-    },
-    {
-     "market": "yahoo_auction",
-     "store": "ストア出品",
-     "title": "APTANY アプタニー RP203A サマータイヤ 155/65R14 75T 4本 2026年製造 夏タイヤ 安い 激安 タイヤ 送料無料",
-     "price": 15853,
-     "quantity": 4,
-     "unit_price": 3963,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/e1253559982",
-     "shipping": 0,
-     "inferred": false
-    },
-    {
-     "market": "yahoo_auction",
-     "store": "個人出品",
-     "title": "2026年製 ミシュラン エナジー セイバー4 155/65R14 ( 4本セット) サマータイヤ 夏タイヤ 正規輸入品!",
-     "price": 17200,
-     "quantity": 4,
-     "unit_price": 4300,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/c1244683786",
-     "shipping": null,
-     "inferred": false
     }
    ],
    "previousLowestUnitPrice": 3380,
@@ -285,20 +308,20 @@
    ]
   },
   "wz1": {
-   "checkedAt": "2026-12-12T11:45:38+09:00",
+   "checkedAt": "2026-12-13T10:26:42+09:00",
    "status": "ok",
    "lowestUnitPrice": 6975,
    "lowestSetPrice": 27900,
    "lowestStore": "個人出品",
    "lowestMarket": "yahoo_auction",
    "lowestUrl": "https://auctions.yahoo.co.jp/jp/auction/e1255307120",
-   "medianUnitPrice": 10375,
+   "medianUnitPrice": 10512,
    "top3AvgUnitPrice": 7150,
-   "offerCount": 18,
+   "offerCount": 20,
    "perMarket": {
     "rakuten": 0,
     "yahoo_shopping": 0,
-    "yahoo_auction": 18,
+    "yahoo_auction": 20,
     "amazon": 0
    },
    "marketStatus": {
@@ -307,14 +330,13 @@
     "yahoo_auction": "ok"
    },
    "excluded": {
-    "入札あり": 1,
-    "タイトルに別の価格の記載あり": 5,
-    "除外語「ホイールセット」": 10,
     "本数の記載なし": 3,
-    "新品以外": 4,
+    "タイトルに別の価格の記載あり": 5,
     "即決なし": 5,
-    "除外語「中古」": 3,
-    "単価が範囲外": 1
+    "除外語「ホイールセット」": 9,
+    "新品以外": 4,
+    "単価が範囲外": 2,
+    "除外語「中古」": 2
    },
    "offers": [
     {
