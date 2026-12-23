@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-23T12:32:39+09:00",
+ "checkedAt": "2026-12-24T01:49:48+09:00",
  "size": "155/65R14",
  "targets": [
   {
@@ -64,20 +64,20 @@
  ],
  "snapshots": {
   "vrx3": {
-   "checkedAt": "2026-12-23T12:32:39+09:00",
+   "checkedAt": "2026-12-24T01:49:48+09:00",
    "status": "ok",
-   "lowestUnitPrice": 6250,
-   "lowestSetPrice": 25000,
+   "lowestUnitPrice": 5500,
+   "lowestSetPrice": 22000,
    "lowestStore": "個人出品",
    "lowestMarket": "yahoo_auction",
-   "lowestUrl": "https://auctions.yahoo.co.jp/jp/auction/1257274220",
-   "medianUnitPrice": 6750,
-   "top3AvgUnitPrice": 6542,
-   "offerCount": 5,
+   "lowestUrl": "https://auctions.yahoo.co.jp/jp/auction/k1257411629",
+   "medianUnitPrice": 7150,
+   "top3AvgUnitPrice": 6125,
+   "offerCount": 11,
    "perMarket": {
     "rakuten": 0,
     "yahoo_shopping": 0,
-    "yahoo_auction": 5,
+    "yahoo_auction": 11,
     "amazon": 0
    },
    "marketStatus": {
@@ -86,16 +86,27 @@
     "yahoo_auction": "ok"
    },
    "excluded": {
-    "即決なし": 9,
-    "入札あり": 11,
-    "除外語「中古」": 5,
-    "タイトルに別の価格の記載あり": 6,
-    "新品以外": 11,
-    "除外語「ホイールセット」": 1,
+    "即決なし": 11,
+    "入札あり": 10,
+    "タイトルに別の価格の記載あり": 3,
+    "新品以外": 7,
+    "除外語「ホイールセット」": 2,
+    "除外語「中古」": 4,
     "単価が範囲外": 1,
     "本数の記載なし": 1
    },
    "offers": [
+    {
+     "market": "yahoo_auction",
+     "store": "個人出品",
+     "title": "送料無料「一部地域除く」 2023年製 新品 4本 155/65R14 ブリヂストン VRX3",
+     "price": 22000,
+     "quantity": 4,
+     "unit_price": 5500,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/k1257411629",
+     "shipping": 0,
+     "inferred": false
+    },
     {
      "market": "yahoo_auction",
      "store": "個人出品",
@@ -132,23 +143,67 @@
     {
      "market": "yahoo_auction",
      "store": "個人出品",
-     "title": "【2026年製】ブリヂストン BLIZZAK VRX3 155/65R14+HF-15 4本送料込53000円●N-BOX●N-WGN●タント●ムーヴ●スペーシア スタッドレス",
-     "price": 41000,
+     "title": "当日〜2日後出荷4本送料込★2026年★ブリヂストン☆ブリザック☆155/65R14★VRX3★スタッドレスタイヤ☆冬タイヤ、軽自動車サイズ6",
+     "price": 28500,
      "quantity": 4,
-     "unit_price": 10250,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/1257099012",
-     "shipping": null,
+     "unit_price": 7125,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/t1257024302",
+     "shipping": 0,
      "inferred": false
     },
     {
      "market": "yahoo_auction",
      "store": "個人出品",
-     "title": "【2026年製】ブリヂストン BLIZZAK VRX3 155/65R14+TB-015F 4本送料込57800円●N-BOX●N-WGN●タント●スペーシア スタッドレス+アルミ",
-     "price": 45800,
+     "title": "送料無料 在庫新品 スタッドレス 2026年製 155/65R14 BS VRX3 4本セット 在庫あり",
+     "price": 28600,
      "quantity": 4,
-     "unit_price": 11450,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/c1256326149",
-     "shipping": null,
+     "unit_price": 7150,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/s1254306641",
+     "shipping": 0,
+     "inferred": false
+    },
+    {
+     "market": "yahoo_auction",
+     "store": "ストア出品",
+     "title": "【新品26年製】BRIDGESTONE BLIZZAK VRX3 155/65R14 75Q スタッドレスタイヤ 4本セット ブリヂストン ブリザック",
+     "price": 29000,
+     "quantity": 4,
+     "unit_price": 7250,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/o1257159318",
+     "shipping": 0,
+     "inferred": false
+    },
+    {
+     "market": "yahoo_auction",
+     "store": "個人出品",
+     "title": "【送料無料 2026年製 4本セット】日本製 VRX3 155/65R14 75Q 4本送料込み 29000円 BS 155/65/14 ブリヂストン スタッドレス 個人宅宛てOK!",
+     "price": 29000,
+     "quantity": 4,
+     "unit_price": 7250,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/t1257067060",
+     "shipping": 0,
+     "inferred": false
+    },
+    {
+     "market": "yahoo_auction",
+     "store": "個人出品",
+     "title": "2026年製ブリヂストン BLIZZAK VRX3 155/65R14 75Q スタッドレス 4本セット",
+     "price": 29800,
+     "quantity": 4,
+     "unit_price": 7450,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/z754502000",
+     "shipping": 0,
+     "inferred": false
+    },
+    {
+     "market": "yahoo_auction",
+     "store": "個人出品",
+     "title": "26年製!正規品!送料込み!全国一律31000円! 155/65R14ブリヂストンVRX3 スタッドレス4本 新品 ブリザック",
+     "price": 31000,
+     "quantity": 4,
+     "unit_price": 7750,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/r1253709472",
+     "shipping": 0,
      "inferred": false
     }
    ],
@@ -159,20 +214,20 @@
    ]
   },
   "summer": {
-   "checkedAt": "2026-12-23T12:32:39+09:00",
+   "checkedAt": "2026-12-24T01:49:48+09:00",
    "status": "ok",
    "lowestUnitPrice": 3440,
    "lowestSetPrice": 13760,
    "lowestStore": "ストア出品",
    "lowestMarket": "yahoo_auction",
    "lowestUrl": "https://auctions.yahoo.co.jp/jp/auction/n1257186528",
-   "medianUnitPrice": 3745,
+   "medianUnitPrice": 3545,
    "top3AvgUnitPrice": 3440,
-   "offerCount": 12,
+   "offerCount": 10,
    "perMarket": {
     "rakuten": 0,
     "yahoo_shopping": 0,
-    "yahoo_auction": 12,
+    "yahoo_auction": 10,
     "amazon": 0
    },
    "marketStatus": {
@@ -181,11 +236,12 @@
     "yahoo_auction": "ok"
    },
    "excluded": {
-    "即決なし": 3,
-    "新品以外": 22,
-    "除外語「中古」": 11,
+    "除外語「ホイールセット」": 1,
+    "新品以外": 27,
     "サイズ違い": 1,
-    "除外語「ホイールセット」": 1
+    "除外語「中古」": 8,
+    "即決なし": 2,
+    "タイトルに別の価格の記載あり": 1
    },
    "offers": [
     {
@@ -228,7 +284,7 @@
      "price": 14160,
      "quantity": 4,
      "unit_price": 3540,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/p1257251929",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/g1257387104",
      "shipping": 0,
      "inferred": false
     },
@@ -280,21 +336,21 @@
      "market": "yahoo_auction",
      "store": "個人出品",
      "title": "2026年製 ミシュラン エナジー セイバー4 155/65R14 ( 4本セット) サマータイヤ 夏タイヤ 正規輸入品!",
-     "price": 21750,
+     "price": 17200,
      "quantity": 4,
-     "unit_price": 5438,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/l1255313627",
-     "shipping": 0,
+     "unit_price": 4300,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/w1256320986",
+     "shipping": null,
      "inferred": false
     },
     {
      "market": "yahoo_auction",
-     "store": "ストア出品",
-     "title": "軽【2026年新品夏タイヤ】155/65R14 75H 4本セット サマー ブリヂストン ニューノ NEWNO N-BOX タント スペーシア N-ONE サクラ 臨",
-     "price": 22000,
+     "store": "個人出品",
+     "title": "2026年製 ミシュラン エナジー セイバー4 155/65R14 ( 4本セット) サマータイヤ 夏タイヤ 正規輸入品!",
+     "price": 21750,
      "quantity": 4,
-     "unit_price": 5500,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/j1254908274",
+     "unit_price": 5438,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/l1255313627",
      "shipping": 0,
      "inferred": false
     }
@@ -306,7 +362,7 @@
    ]
   },
   "wz1": {
-   "checkedAt": "2026-12-23T12:32:39+09:00",
+   "checkedAt": "2026-12-24T01:49:48+09:00",
    "status": "ok",
    "lowestUnitPrice": 6250,
    "lowestSetPrice": 25000,
@@ -329,12 +385,12 @@
    },
    "excluded": {
     "入札あり": 1,
+    "即決なし": 5,
     "本数の記載なし": 4,
-    "即決なし": 6,
     "タイトルに別の価格の記載あり": 3,
-    "新品以外": 5,
-    "除外語「中古」": 5,
-    "除外語「ホイールセット」": 7
+    "新品以外": 4,
+    "除外語「ホイールセット」": 9,
+    "除外語「中古」": 5
    },
    "offers": [
     {
@@ -421,18 +477,7 @@
      "price": 40800,
      "quantity": 4,
      "unit_price": 10200,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/c1255724440",
-     "shipping": 0,
-     "inferred": false
-    },
-    {
-     "market": "yahoo_auction",
-     "store": "個人出品",
-     "title": "新品 ブリヂストン 155/65R14 WZ-1 スタッドレス 4本 ダイハツ タント カスタム ムーヴ キャンバス コンテ ウェイク ミラ 純正サイズ",
-     "price": 41000,
-     "quantity": 4,
-     "unit_price": 10250,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/e1253015864",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/j1257423219",
      "shipping": 0,
      "inferred": false
     },
@@ -444,6 +489,17 @@
      "quantity": 4,
      "unit_price": 10250,
      "url": "https://auctions.yahoo.co.jp/jp/auction/u1253317071",
+     "shipping": 0,
+     "inferred": false
+    },
+    {
+     "market": "yahoo_auction",
+     "store": "個人出品",
+     "title": "新品 ブリヂストン 155/65R14 WZ-1 スタッドレス 4本 ダイハツ タント カスタム ムーヴ キャンバス コンテ ウェイク ミラ 純正サイズ",
+     "price": 41000,
+     "quantity": 4,
+     "unit_price": 10250,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/e1253015864",
      "shipping": 0,
      "inferred": false
     }
