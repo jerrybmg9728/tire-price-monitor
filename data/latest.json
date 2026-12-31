@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-31T02:14:51+09:00",
+ "checkedAt": "2026-12-31T12:49:07+09:00",
  "size": "155/65R14",
  "targets": [
   {
@@ -64,7 +64,7 @@
  ],
  "snapshots": {
   "vrx3": {
-   "checkedAt": "2026-12-31T02:14:51+09:00",
+   "checkedAt": "2026-12-31T12:49:07+09:00",
    "status": "ok",
    "lowestUnitPrice": 6238,
    "lowestSetPrice": 24950,
@@ -72,12 +72,12 @@
    "lowestMarket": "yahoo_auction",
    "lowestUrl": "https://auctions.yahoo.co.jp/jp/auction/j1258310843",
    "medianUnitPrice": 7150,
-   "top3AvgUnitPrice": 6838,
-   "offerCount": 11,
+   "top3AvgUnitPrice": 6829,
+   "offerCount": 12,
    "perMarket": {
     "rakuten": 0,
     "yahoo_shopping": 0,
-    "yahoo_auction": 11,
+    "yahoo_auction": 12,
     "amazon": 0
    },
    "marketStatus": {
@@ -86,13 +86,14 @@
     "yahoo_auction": "ok"
    },
    "excluded": {
-    "即決なし": 11,
-    "新品以外": 12,
-    "除外語「中古」": 4,
+    "即決なし": 9,
+    "新品以外": 15,
     "単価が範囲外": 2,
-    "タイトルに別の価格の記載あり": 2,
-    "本数の記載なし": 6,
     "除外語「ホイールセット」": 1,
+    "本数の記載なし": 5,
+    "タイトルに別の価格の記載あり": 2,
+    "除外語「中古」": 2,
+    "除外語「ホイール付」": 1,
     "入札あり": 1
    },
    "offers": [
@@ -104,6 +105,17 @@
      "quantity": 4,
      "unit_price": 6238,
      "url": "https://auctions.yahoo.co.jp/jp/auction/j1258310843",
+     "shipping": 0,
+     "inferred": false
+    },
+    {
+     "market": "yahoo_auction",
+     "store": "個人出品",
+     "title": "当日〜2日後出荷4本送料込★2026年★ブリヂストン☆ブリザック☆155/65R14★VRX3★スタッドレスタイヤ☆冬タイヤ、軽自動車サイズ3",
+     "price": 28500,
+     "quantity": 4,
+     "unit_price": 7125,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/e1253737564",
      "shipping": 0,
      "inferred": false
     },
@@ -132,17 +144,6 @@
     {
      "market": "yahoo_auction",
      "store": "個人出品",
-     "title": "送料無料 2026年製 新品未使用品 スタッドレス 155/65R14 BS VRX3 4本セット 在庫あり 個人宅配送可",
-     "price": 28600,
-     "quantity": 4,
-     "unit_price": 7150,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/t1257794293",
-     "shipping": 0,
-     "inferred": false
-    },
-    {
-     "market": "yahoo_auction",
-     "store": "個人出品",
      "title": "送料無料 2026年製 新品 未使用品 スタッドレス 155/65R14 ブリヂストン VRX3 4本セット 軽自動車 セール",
      "price": 28600,
      "quantity": 4,
@@ -154,11 +155,33 @@
     {
      "market": "yahoo_auction",
      "store": "個人出品",
+     "title": "送料無料 2026年製 新品未使用品 スタッドレス 155/65R14 BS VRX3 4本セット 在庫あり 個人宅配送可",
+     "price": 28600,
+     "quantity": 4,
+     "unit_price": 7150,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/t1257794293",
+     "shipping": 0,
+     "inferred": false
+    },
+    {
+     "market": "yahoo_auction",
+     "store": "個人出品",
      "title": "送料無料 在庫新品 スタッドレス 2026年製 155/65R14 BS VRX3 4本セット 在庫あり",
      "price": 28600,
      "quantity": 4,
      "unit_price": 7150,
      "url": "https://auctions.yahoo.co.jp/jp/auction/p1257799608",
+     "shipping": 0,
+     "inferred": false
+    },
+    {
+     "market": "yahoo_auction",
+     "store": "個人出品",
+     "title": "送料無料 新品未使用品 スタッドレス 155/65R14 BS VRX3 4本セット 在庫あり 2026年製",
+     "price": 28600,
+     "quantity": 4,
+     "unit_price": 7150,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/w1257015396",
      "shipping": 0,
      "inferred": false
     },
@@ -176,34 +199,12 @@
     {
      "market": "yahoo_auction",
      "store": "ストア出品",
-     "title": "2026年製 ブリヂストン ブリザック VRX3 155/65R14 75Q スタッドレスタイヤ4本セット",
-     "price": 35800,
-     "quantity": 4,
-     "unit_price": 8950,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/n1254770750",
-     "shipping": 0,
-     "inferred": false
-    },
-    {
-     "market": "yahoo_auction",
-     "store": "ストア出品",
      "title": "冬新品 2026年製 4本 会社宛送料無料 155/65R14×4.5J 75Q ブリヂストン ブリザック VRX3 スチール ワゴンR アルト ムーブ タント NO,D7756",
      "price": 37500,
      "quantity": 4,
      "unit_price": 9375,
      "url": "https://auctions.yahoo.co.jp/jp/auction/l1257851203",
      "shipping": null,
-     "inferred": false
-    },
-    {
-     "market": "yahoo_auction",
-     "store": "ストア出品",
-     "title": "【新品26年製】ブリヂストン スタッドレスタイヤ・ホイール 4本セット VRX3 155/65R14 75Q & テッド 14×4.5J PCD100/4H +45 軽自動車",
-     "price": 54950,
-     "quantity": 4,
-     "unit_price": 13738,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/c1258038008",
-     "shipping": 0,
      "inferred": false
     }
    ],
@@ -214,7 +215,7 @@
    ]
   },
   "summer": {
-   "checkedAt": "2026-12-31T02:14:51+09:00",
+   "checkedAt": "2026-12-31T12:49:07+09:00",
    "status": "ok",
    "lowestUnitPrice": 3440,
    "lowestSetPrice": 13760,
@@ -223,11 +224,11 @@
    "lowestUrl": "https://auctions.yahoo.co.jp/jp/auction/t1258033197",
    "medianUnitPrice": 4455,
    "top3AvgUnitPrice": 3473,
-   "offerCount": 15,
+   "offerCount": 13,
    "perMarket": {
     "rakuten": 0,
     "yahoo_shopping": 0,
-    "yahoo_auction": 15,
+    "yahoo_auction": 13,
     "amazon": 0
    },
    "marketStatus": {
@@ -236,10 +237,12 @@
     "yahoo_auction": "ok"
    },
    "excluded": {
-    "新品以外": 25,
     "除外語「中古」": 8,
-    "本数の記載なし": 1,
-    "タイトルに別の価格の記載あり": 1
+    "新品以外": 24,
+    "除外語「BLIZZAK」": 1,
+    "除外語「ホイールセット」": 1,
+    "本数の記載なし": 2,
+    "即決なし": 1
    },
    "offers": [
     {
@@ -272,17 +275,6 @@
      "quantity": 4,
      "unit_price": 3540,
      "url": "https://auctions.yahoo.co.jp/jp/auction/e1258271037",
-     "shipping": 0,
-     "inferred": false
-    },
-    {
-     "market": "yahoo_auction",
-     "store": "ストア出品",
-     "title": "155/65R14 75T 4本セット 2026年製造 新品サマータイヤ GRENLANDER COLO H02 送料無料 155/65/14",
-     "price": 14160,
-     "quantity": 4,
-     "unit_price": 3540,
-     "url": "https://auctions.yahoo.co.jp/jp/auction/u1257165924",
      "shipping": 0,
      "inferred": false
     },
@@ -351,6 +343,17 @@
      "url": "https://auctions.yahoo.co.jp/jp/auction/j1254908274",
      "shipping": 0,
      "inferred": false
+    },
+    {
+     "market": "yahoo_auction",
+     "store": "個人出品",
+     "title": "26年製!送料込み!全国一律23000円! 155/65R14ヨコハマタイヤ S306 新品4本 夏タイヤ サマータイヤ",
+     "price": 23000,
+     "quantity": 4,
+     "unit_price": 5750,
+     "url": "https://auctions.yahoo.co.jp/jp/auction/v1258015574",
+     "shipping": 0,
+     "inferred": false
     }
    ],
    "previousLowestUnitPrice": 3440,
@@ -360,20 +363,20 @@
    ]
   },
   "wz1": {
-   "checkedAt": "2026-12-31T02:14:51+09:00",
+   "checkedAt": "2026-12-31T12:49:07+09:00",
    "status": "ok",
    "lowestUnitPrice": 6250,
    "lowestSetPrice": 25000,
    "lowestStore": "個人出品",
    "lowestMarket": "yahoo_auction",
    "lowestUrl": "https://auctions.yahoo.co.jp/jp/auction/b1253299434",
-   "medianUnitPrice": 10525,
+   "medianUnitPrice": 10388,
    "top3AvgUnitPrice": 7567,
-   "offerCount": 11,
+   "offerCount": 10,
    "perMarket": {
     "rakuten": 0,
     "yahoo_shopping": 0,
-    "yahoo_auction": 11,
+    "yahoo_auction": 10,
     "amazon": 0
    },
    "marketStatus": {
@@ -384,10 +387,10 @@
    "excluded": {
     "即決なし": 5,
     "本数の記載なし": 2,
-    "新品以外": 2,
-    "除外語「ホイールセット」": 4,
+    "除外語「ホイールセット」": 5,
+    "新品以外": 3,
     "除外語「中古」": 3,
-    "単価が範囲外": 23
+    "単価が範囲外": 22
    },
    "offers": [
     {
